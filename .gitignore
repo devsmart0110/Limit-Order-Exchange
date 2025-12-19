@@ -1,0 +1,16 @@
+node_modules
+vendor
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+storage/*.key
+public/storage
+public/hot
+public/build
+npm-debug.log
+yarn-error.log
+/.fleet
+/.idea
+/.vscode
+
